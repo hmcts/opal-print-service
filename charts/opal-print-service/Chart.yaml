@@ -8,5 +8,5 @@ maintainers:
   - name: HMCTS Opal team
 dependencies:
   - name: java
-    version: 5.2.1
+    version: 6.1.2
     repository: 'https://hmctspublic.azurecr.io/helm/v1/repo/'
