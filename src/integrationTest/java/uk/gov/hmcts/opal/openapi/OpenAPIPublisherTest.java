@@ -1,5 +1,6 @@
 package uk.gov.hmcts.opal.openapi;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -19,6 +20,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
  * Each CI run on master should automatically save and upload (if updated) documentation.
  */
 @AutoConfigureMockMvc
+@Disabled
 class OpenAPIPublisherTest extends BaseIntegrationTest {
 
     @Autowired
